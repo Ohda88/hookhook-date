@@ -1,0 +1,119 @@
+/* 鈎鈎 Date Design Tokens — 方向 D 文青手作 Linen & Light
+ * 版本 v1.2｜2026-11-27（台北 UTC+8）｜規範全文：design_system.md
+ * v1.2 新增：--c-logo-ground #B3B19A、--c-logo-accent #FCB948（正式 Logo 專用）
+ * 字體引入（放在 <head>，要在本檔之前）：
+ * <link rel="preconnect" href="https://fonts.googleapis.com">
+ * <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ * <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Lora:ital,wght@1,400;1,500&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+ */
+:root {
+  /* ── 品牌色（D 原色）── */
+  --c-bg:        #FAF6EE; /* 生成白：頁面底色 */
+  --c-linen:     #EAE2D3; /* 亞麻：區塊、商品圖底、卡片底 */
+  --c-rattan:    #CDB68C; /* 藤編：裝飾線、圖示、IG 色塊（不可當文字色） */
+  --c-moss:      #8A9A7B; /* 苔綠：大面積色塊、插圖（上面的文字只能用 --c-ink 且 ≥24px） */
+  --c-ink:       #3C3A35; /* 墨灰：主要文字、標題 */
+  --c-terra:     #B9704F; /* 陶土：小面積裝飾（印章外框、圓點），不可放小字 */
+  /* ── 無障礙功能色（文字／按鈕用，對比值已達 WCAG AA）── */
+  --c-ink-soft:  #655F55; /* 次要文字：bg 5.87、linen 4.91 */
+  --c-moss-deep: #56664B; /* ✅定案：所有按鈕底、連結、焦點框。白字 6.18、bg 上 5.73、linen 上 4.80 */
+  --c-terra-deep:#8F5338; /* 新品/售完標籤文字：bg 5.63、linen 4.71；白字 6.07 */
+  --c-white:     #FFFFFF;
+  /* ✅定案 2026-11-27：正式 Logo 專用色（只用於 Logo 及其容器，不可當內文／按鈕） */
+  --c-logo-ground:#B3B19A; /* Logo 底，原檔實測 RGB(179,177,154)；白字對比僅 2.17，必須保留黑描邊 */
+  --c-logo-accent:#FCB948; /* Logo 右側黃斜線，原檔中位值 RGB(252,185,72) */
+  --c-logo-fill: #FFFFFF;  /* Logo 字填色 */
+  --c-logo-shadow:#000000; /* Logo 偏移描邊／陰影 */
+  --c-line:      rgba(60, 58, 53, 0.28); /* 虛線分隔、邊框 */
+  --c-overlay:   rgba(60, 58, 53, 0.45); /* 手機選單遮罩 */
+
+  /* ✅定案：商品列表主圖背景（攝影／AI 去背後統一底色） */
+  --c-photo-bg:  #EAE2D3;
+
+  /* 按鈕、連結（✅定案） */
+  --btn-bg: var(--c-moss-deep);
+  --btn-bg-hover: #4A5940;
+  --btn-text: var(--c-white);
+  --link: var(--c-moss-deep);
+
+  /* ✅定案：「AI 生成示意圖」標籤（網站用 HTML 疊在圖上，放左下角） */
+  --ai-badge-bg: rgba(250, 246, 238, 0.9);
+  --ai-badge-text: #3C3A35;
+  --ai-badge-size: 13px;
+  --ai-badge-pad: 4px 10px;
+  --ai-badge-offset: 8px; /* 平板以上 12px */
+
+  /* ── 字體 ── */
+  --f-title: "LXGW WenKai TC", "Noto Sans TC", serif;
+  --f-en:    "Lora", Georgia, serif;           /* 一律 italic */
+  --f-body:  "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+
+  /* ── 字級（手機預設；桌機見 @media）── */
+  --fs-h1: 32px;  --lh-h1: 1.35;
+  --fs-h2: 26px;  --lh-h2: 1.4;
+  --fs-h3: 21px;  --lh-h3: 1.45;
+  --fs-h4: 18px;  --lh-h4: 1.5;
+  --fs-body: 16px; --lh-body: 2.0;
+  --fs-price: 17px;
+  --fs-btn: 15px;
+  --fs-note: 13px; --lh-note: 1.7;
+  --fs-en-sub: 15px;
+  --ls-title: 0.04em;
+  --ls-body: 0.02em;
+  --ls-btn: 0.1em;
+  --ls-note: 0.04em;
+
+  /* ── 間距刻度（4px 基準）── */
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 24px; --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --sp-9: 96px; --sp-10: 128px;
+  --section-y: 64px;  /* 區塊上下間距（手機） */
+  --gutter: 16px;     /* 欄距（手機） */
+  --page-x: 20px;     /* 頁面左右內距（手機） */
+
+  /* ── 版面 ── */
+  --max-w: 1200px;
+  --max-w-text: 680px;
+  --header-h: 60px;
+
+  /* ── 圓角／線條／陰影 ── */
+  --r-sm: 4px;      /* 輸入框、縮圖 */
+  --r-md: 8px;      /* 卡片、圖片 */
+  --r-lg: 16px;     /* 大區塊 */
+  --r-hero: 0 0 72px 0; /* 主視覺圖右下大圓角（手機） */
+  --r-pill: 999px;  /* 按鈕、標籤 */
+  --line-dashed: 1px dashed var(--c-line);
+  --line-solid: 1px solid var(--c-line);
+  --shadow-card: 0 2px 12px rgba(60, 58, 53, 0.06);
+  --focus-ring: 0 0 0 3px var(--c-bg), 0 0 0 5px var(--c-moss-deep);
+
+  /* ── 動態 ── */
+  --t-fast: 150ms ease-out;
+  --t-base: 250ms ease-out;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --fs-h1: 40px; --fs-h2: 30px; --fs-h3: 23px; --fs-h4: 19px;
+    --section-y: 96px; --gutter: 24px; --page-x: 40px; --header-h: 72px;
+    --r-hero: 0 0 120px 0;
+    --ai-badge-offset: 12px;
+  }
+}
+@media (min-width: 1200px) {
+  :root {
+    --fs-h1: 48px; --fs-h2: 34px; --fs-h3: 24px; --fs-h4: 20px;
+    --fs-body: 17px; --fs-price: 18px;
+    --section-y: 128px; --gutter: 32px; --page-x: 48px;
+  }
+}
+
+/* 「AI 生成示意圖」標籤元件：<figure class="ai-img"><img …><span class="ai-badge">AI 生成示意圖</span></figure> */
+.ai-img { position: relative; margin: 0; }
+.ai-badge {
+  position: absolute; left: var(--ai-badge-offset); bottom: var(--ai-badge-offset); z-index: 2;
+  padding: var(--ai-badge-pad); border-radius: var(--r-pill);
+  background: var(--ai-badge-bg); color: var(--ai-badge-text);
+  font: 400 var(--ai-badge-size)/1.4 var(--f-body); letter-spacing: 0.04em;
+  pointer-events: none;
+}

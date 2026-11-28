@@ -1,0 +1,122 @@
+{
+  "settings": {
+    "currency": "NT$",
+    "buy_label": "立即購買",
+    "buy_pending_label": "購買方式即將開放",
+    "default_buy_url": ""
+  },
+  "products": [
+    {
+      "id": "bag01",
+      "name": "白日小花 掌心鈎織斜背包",
+      "name_en": "",
+      "category": "斜背包",
+      "color": "米白",
+      "material": "手工鈎織",
+      "size_cm": "約 10 × 15 cm",
+      "strap_length_cm": null,
+      "weight_g": null,
+      "price_twd": 1180,
+      "status": "待David確認",
+      "badge": "新品",
+      "buy_url": "",
+      "description": "白日裡，開在身邊的一朵朵小花。米白色手工花朵鏤空鈎織，光會從縫隙裡透過來。約 10×15 公分，剛好一個掌心，放得下口紅、耳機、幾枚零錢，出門只帶最需要的那幾樣。鈎織肩帶，掛上銀色鉤扣，斜背剛剛好，輕輕的。",
+      "details": {
+        "尺寸": "約 10 × 15 cm（約略值，上架前確認）；肩帶長度、重量待確認",
+        "容量": "口紅、耳機、零錢等隨身小物（手機多半放不下）",
+        "材質與編織方式": "手工鈎織，花朵鏤空花樣；鈎織肩帶、銀色鉤扣（線材待確認）",
+        "保養方式": "待補",
+        "運送與退換": "待補"
+      },
+      "images": [
+        {
+          "src": "images/bag01/bag01-ivory-01-800.webp",
+          "src_large": "images/bag01/bag01-ivory-01-1600.webp",
+          "alt": "白日小花 掌心鈎織斜背包 米白 正面 亞麻色背景",
+          "ai": false
+        },
+        {
+          "src": "images/bag01/bag01-ivory-03-800.webp",
+          "src_large": "images/bag01/bag01-ivory-03-1600.webp",
+          "alt": "白日小花 掌心鈎織斜背包 實拍原圖 木地板上",
+          "ai": false
+        },
+        {
+          "src": "images/bag01/bag01-ivory-07-800.webp",
+          "src_large": "images/bag01/bag01-ivory-07-1600.webp",
+          "alt": "白日小花 掌心鈎織斜背包 放在亞麻布上的情境（AI 生成示意圖）",
+          "ai": true
+        }
+      ],
+      "sale_price_twd": 980,
+      "sale_label": "開幕早鳥",
+      "sale_limit_qty": 5,
+      "shipping_included": null
+    },
+    {
+      "id": "bag02",
+      "name": "午後奶茶 鈎織托特包",
+      "name_en": "",
+      "category": "托特包",
+      "color": "奶茶色",
+      "material": "鈎織",
+      "size_cm": "長 27 × 寬 25 cm",
+      "strap_length_cm": 40,
+      "weight_g": null,
+      "price_twd": 1780,
+      "status": "上架",
+      "badge": "",
+      "buy_url": "",
+      "description": "午後的一杯奶茶，溫溫的顏色。奶茶色手工鈎織托特，包口下方有鏤空帶，光會從織紋裡透出來。黑色提把與包口滾邊，正面有銀灰色手繡簽名。長 27、寬 25 公分，提把 40 公分，適合日常手提外出。",
+      "details": {
+        "尺寸": "長 27 × 寬 25 公分，提把 40 公分（手工製作約 ±1–2 cm 誤差）",
+        "容量": "待確認",
+        "材質與編織方式": "奶茶色／米色鈎織包身；兩條黑色鈎織提把、黑色包口滾邊。包口下方有約 3–4 排橫向鏤空花樣。正面偏右有銀灰色刺繡簽名／logo（字樣待確認）。右上角包口可見一條與包身同色的小鈎織環。俯視內裡為同色鈎織反面，未見另接布料內襯；未見拉鍊或扣具。線材種類待確認。",
+        "保養方式": "待補",
+        "運送與退換": "待補"
+      },
+      "images": [
+        {
+          "ai": false,
+          "alt": "午後奶茶 鈎織托特包 奶茶色 正面 亞麻色背景",
+          "src": "images/bag02/bag02-milktea-01-800.webp",
+          "src_large": "images/bag02/bag02-milktea-01-1600.webp"
+        },
+        {
+          "ai": false,
+          "alt": "午後奶茶 鈎織托特包 實拍 木桌上正面",
+          "src": "images/bag02/bag02-milktea-11-800.webp",
+          "src_large": "images/bag02/bag02-milktea-11-1600.webp"
+        },
+        {
+          "ai": false,
+          "alt": "午後奶茶 鈎織托特包 奶茶色 側面去背（保留手提）亞麻色背景",
+          "src": "images/bag02/bag02-milktea-03-800.webp",
+          "src_large": "images/bag02/bag02-milktea-03-1600.webp"
+        },
+        {
+          "ai": false,
+          "alt": "午後奶茶 鈎織托特包 底部細節",
+          "src": "images/bag02/bag02-milktea-04-800.webp",
+          "src_large": "images/bag02/bag02-milktea-04-1600.webp"
+        },
+        {
+          "ai": false,
+          "alt": "午後奶茶 鈎織托特包 內裡",
+          "src": "images/bag02/bag02-milktea-06-800.webp",
+          "src_large": "images/bag02/bag02-milktea-06-1600.webp"
+        },
+        {
+          "ai": true,
+          "alt": "午後奶茶 鈎織托特包 奶茶色 模特托住展示（AI 生成示意圖）",
+          "src": "images/bag02/bag02-milktea-08-ai-800.webp",
+          "src_large": "images/bag02/bag02-milktea-08-ai-1600.webp"
+        }
+      ],
+      "sale_price_twd": null,
+      "sale_label": "",
+      "sale_limit_qty": null,
+      "shipping_included": null
+    }
+  ]
+}
